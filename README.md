@@ -6,9 +6,9 @@ MCP server that searches a local markdown corpus with TF-IDF retrieval and serve
 
 ## MCP surface
 
-| Kind | Name | Description |
-|------|------|-------------|
-| Tool | `search_docs` | `query` + `k` — returns ranked chunks with path, score, excerpt |
+| Kind     | Name           | Description                                                      |
+| -------- | -------------- | ---------------------------------------------------------------- |
+| Tool     | `search_docs`  | `query` + `k` — returns ranked chunks with path, score, excerpt  |
 | Resource | `doc://{path}` | Full markdown for a relative path (e.g. `doc://rag-patterns.md`) |
 
 ## Run
@@ -31,3 +31,6 @@ Add your own notes under `docs/` and restart the server (or re-run) to re-index.
 ## Claude Desktop
 
 See `docs/claude-desktop-config.md` for `claude_desktop_config.json` snippet. Use an absolute `--directory` path.
+
+![Searching](assets/searching.png)
+![Completed](assets/completed.png)
